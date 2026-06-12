@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akira</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet"
+    href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg minha-navbar" data-bs-theme="dark">
+  <div class="container-fluid d-flex align-items-center">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#home">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="#apresentação">Apresentação</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="#introdução">Introdução</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="#contato">Contato</a>
+        </li>
+    </ul>
+    </div>
+  </div>
+</nav>
+
+    <section id="home">
+    <div class="home">
+    <div class="akira"><h1>AKIRA</h1></div><div class="akira2"><h2>Uma produção em homenagem à obra</h2></div>
+    </div>
+    </section>
+
+    <section id="apresentação">
+    <h2>Apresentação</h2>
+    </section>
+    <p>Oi! Meu nome é Ana Luiza Fiorani e eu fiz este site. É a minha primeira vez mexendo com HTML e CSS, por isso a simplicidade.
+    Para dar entrada nesse novo mundo, escolhi fazer uma página web sobre uma obra da qual eu, particularmente, gosto
+    muito: "Akira". Foi muito bom idealizar e criar tudo o que está aqui. Espero que gostem. Desde já, obrigada.</p>
+
+    <section id="introdução">
+    <h2>Introdução</h2>
+    </section>
+    <p>Akira é uma série de mangá japonesa <a href="https://www.academia.org.br/nossa-lingua/nova-palavra/cyberpunk">cyberpunk</a> pós-apocalíptica, escrita e ilustrada por Katsuhiro Otomo. Foi
+    publicada quinzenalmente na revista Young Magazine, durante o período de 20 de dezembro de 1982 a 25 de junho de
+    1990, com seus 120 capítulos compilados em seis volumes. Ao longo de seu lançamento, a obra foi adaptada para os
+    cinemas, dando origem a um longa-metragem de animação de mesmo nome.</p>
+
+    <p>A trama se passa em Neo-Tóquio, em 2019, três décadas após uma explosão nuclear causar a Terceira Guerra Mundial.
+    O enredo acompanha Kaneda, líder de uma gangue de motoqueiros, tentando salvar seu amigo Tetsuo, que desenvolve
+    poderes psíquicos perigosos após entrar em contato com uma criança misteriosa e passar por um experimento
+    governamental secreto.</p>
+
+    <h2>Personagens</h2>
+    <p>A seguir, confira um breve resumo sobre alguns personagens relevantes:</p>
+
+    <div class="personagens">
+
+        <div class="card" style="width: 18rem;">
+        <img src="kanedapfp.jpg" class="card-img-top" alt="Kaneda">
+        <div class="card-body">
+        <h5 class="card-title">Kaneda</h5>
+        <p class="card-text">Anti-herói, líder de uma gangue de motoqueiros, impulsivo e corajoso.</p>
+        </div>
+        </div>
+
+        <div class="card" style="width: 18rem;">
+        <img src="tetsuopfp.jpg" class="card-img-top" alt="Tetsuo">
+        <div class="card-body">
+        <h5 class="card-title">Tetsuo</h5>
+        <p class="card-text">Complexo, marcado por profundos traumas, inseguro, desenvolve poderes psíquicos.</p>
+        </div>
+        </div>
+
+        <div class="card" style="width: 18rem;">
+        <img src="keipfp.jpg" class="card-img-top" alt="Kei">
+        <div class="card-body">
+        <h5 class="card-title">Kei</h5>
+        <p class="card-text">Determinada, forte, sensível e atua num grupo de resistência contra o governo corrupto.</p>
+        </div>
+        </div>
+
+    </div>
+
+    <h2>Curiosidades</h2>
+    <p>A adaptação cinematográfica de Akira foi inteiramente desenhada e pintada à mão, representando um dos maiores
+    feitos técnicos na história da animação tradicional. Para a pintura, foram usadas 327 tonalidades diferentes,
+    sendo que 50 delas foram criadas exclusivamente para o filme, especialmente para retratar as luzes neon de
+    Neo-Tóquio à noite. Além disso, as vozes dos personagens foram gravadas antes da animação, permitindo uma
+    sincronia labial meticulosa, algo raro para a época, fazendo com que a obra impressione e se destaque, ainda nos
+    dias de hoje, pela qualidade artística.</p>
+
+    <div class="curiosidade-box">
+    <button id="btnCuriosidade">Mostrar outra curiosidade</button>
+    <p id="textoCuriosidade"></p>
+</div>
+
+<div class="galeria-js">
+
+    <h3>Galeria de Cenários</h3>
+
+    <img id="imagemDinamica"
+         src="cenario1.jpg"
+         alt="Cenário de Akira">
+
+    <br>
+
+    <button id="btnImagem">
+        Próxima imagem
+    </button>
+
+</div>
+
+    <div class="anime"><h2>Animação e dublagem</h2>
+    <p>Confira a seguir um trecho do filme dublado em português:</p></div>
+
+    <div class="container my-4">
+      <div class="ratio ratio-16x9">
+        <video controls>
+        <source src="videoplayback.1775087491097.publer.com.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+
+    <div class="premios"><h2>Prêmios e relevância</h2></div>
+
+    <div class="container mt-5">
+  <div class="table-responsive">
+    <table class="table table-striped table-hover align-middle shadow rounded text-center">
+      
+      <thead class="table-danger">
+        <tr>
+          <th scope="col">Obra</th>
+          <th scope="col">Prêmio</th>
+          <th scope="col">Festival/Organização</th>
+          <th scope="col">Ano</th>
+        </tr>
+      </thead>
+
+      <tbody class="table-dark">
+        <tr>
+          <td rowspan="8" class="fw-bold">Akira (mangá)</td>
+          <td>Melhor Mangá Geral</td>
+          <td>Kodansha Manga Award</td>
+          <td>1984</td>
+        </tr>
+        <tr>
+          <td>Favorite Comic</td>
+          <td>Eagle Awards (Reino Unido)</td>
+          <td>1990</td>
+        </tr>
+        <tr>
+          <td>Best American Edition of Foreign Material</td>
+          <td>Harvey Awards</td>
+          <td>1993</td>
+        </tr>
+        <tr>
+          <td>Best U.S. Edition of Foreign Material</td>
+          <td>Eisner Awards</td>
+          <td>2002</td>
+        </tr>
+        <tr>
+          <td>Best Archival Collection</td>
+          <td>Eisner Awards</td>
+          <td>2002</td>
+        </tr>
+        <tr>
+          <td>Best Archival Collection</td>
+          <td>Eisner Awards</td>
+          <td>2018</td>
+        </tr>
+        <tr>
+          <td>Best Publication Design</td>
+          <td>Eisner Awards</td>
+          <td>2018</td>
+        </tr>
+        <tr>
+          <td>Publicação de Clássico</td>
+          <td>Troféu HQ Mix (Brasil)</td>
+          <td>2018</td>
+        </tr>
+        <tr>
+          <td class="fw-bold">Akira (filme)</td>
+          <td>Silver Scream Award</td>
+          <td>Amsterdam Fantastic Film Festival</td>
+          <td>1992</td>
+        </tr>
+      </tbody>
+
+    </table>
+  </div>
+</div>
+    
+    <div class="feedback"><h2>Feedback</h2>
+    <p>Me informe sobre o que achou do site, dessa forma, posso estar sempre melhorando!</p></div>
+
+    <div class="caixa_form">
+
+    <form>
+        <p>
+            <label for="txtnomecompleto">Nome completo</label><br>
+            <input type="text" name="Nomecompleto"
+                   id="txtnomecompleto" required>
+        </p>
+        <p>
+            <label for="txtemail">E-mail</label><br>
+            <input type="email" name="Email"
+                   id="txtemail" required>
+        </p>
+        <p>
+            <label for="txtmensagem">Mensagem</label><br>
+            <input type="text" name="Mensagem"
+                   id="txtmensagem" required>
+        </p>
+        <button type="submit">Enviar</button>
+    </form>
+    </div>
+
+    <div class="avaliacao">
+
+    <h3>Avalie o site</h3>
+
+    <div class="estrelas">
+        <span class="estrela" data-valor="1">★</span>
+        <span class="estrela" data-valor="2">★</span>
+        <span class="estrela" data-valor="3">★</span>
+        <span class="estrela" data-valor="4">★</span>
+        <span class="estrela" data-valor="5">★</span>
+    </div>
+
+    <p id="mensagemAvaliacao"></p>
+
+    </div>
+
+    <section id="contato">
+    <footer class="footer">
+    <a href="https://www.instagram.com/ana_fiorani?igsh=MXIxZWVmYzFqd2ptbw==">Instagram</a>
+    <a href="https://github.com/anafiorani">GitHub</a>
+    </footer>
+    </section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
